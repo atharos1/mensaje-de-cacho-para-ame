@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#7cc4f5">
 <title>Un mensajito desde el cielo</title>
+<link rel="preload" as="image" href="foto.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3l4 9 9 1-7 6 2 10-8-5-8 5 2-10-7-6 9-1z' fill='%23ffd34d'/></svg>">
 <style>
 *{box-sizing:border-box}
@@ -46,6 +47,13 @@ a:focus-visible{outline:3px solid #27407a;border-radius:8px}
 @keyframes late{50%{transform:scale(1.14)}}
 .feliz{display:none}.suena .feliz{display:block}.suena .ojos{display:none}
 @media (prefers-reduced-motion:reduce){.brillo,.suena .aura{animation:none}}
+
+#foto{opacity:0;transform:scale(.2) rotate(-25deg);transform-origin:200px 262px;transition:transform 1.1s cubic-bezier(.2,1.5,.4,1) .15s,opacity .5s .15s}
+.abierta #foto{opacity:1;transform:none}
+.lugar,.boton{transition:transform 1s cubic-bezier(.3,1.3,.5,1)}
+.lugar{transform-origin:200px 226px}
+.abierta .lugar{transform:translate(-112px,112px) scale(.46)}
+.abierta .boton{transform:translate(104px,6px)}
 </style>
 </head>
 <body>
@@ -54,19 +62,20 @@ a:focus-visible{outline:3px solid #27407a;border-radius:8px}
 <h1>Un mensajito desde el cielo</h1>
 <p class="de">del abuelo Cacho</p>
 <button id="boton" aria-label="Escuchar al abuelo Cacho">
-<svg viewBox="0 64 400 312" aria-hidden="true"><defs><radialGradient id="g"><stop offset=".35" stop-color="#fffbe0"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient></defs>
+<svg viewBox="0 64 400 326" aria-hidden="true"><defs><radialGradient id="g"><stop offset=".35" stop-color="#fffbe0"/><stop offset="1" stop-color="#fff3b0" stop-opacity="0"/></radialGradient></defs>
 <g><path class="fondo" d="M18 262A182 182 0 0 1 382 262" pathLength="100" stroke="#ff7b8a"/><path class="fondo" d="M29 262A171 171 0 0 1 371 262" pathLength="100" stroke="#ffb05c"/><path class="fondo" d="M40 262A160 160 0 0 1 360 262" pathLength="100" stroke="#ffe066"/><path class="fondo" d="M51 262A149 149 0 0 1 349 262" pathLength="100" stroke="#7ed89a"/><path class="fondo" d="M62 262A138 138 0 0 1 338 262" pathLength="100" stroke="#6fb7ff"/><path class="fondo" d="M73 262A127 127 0 0 1 327 262" pathLength="100" stroke="#b79bf2"/></g><g id="arco"><path class="color" d="M18 262A182 182 0 0 1 382 262" pathLength="100" stroke="#ff7b8a"/><path class="color" d="M29 262A171 171 0 0 1 371 262" pathLength="100" stroke="#ffb05c"/><path class="color" d="M40 262A160 160 0 0 1 360 262" pathLength="100" stroke="#ffe066"/><path class="color" d="M51 262A149 149 0 0 1 349 262" pathLength="100" stroke="#7ed89a"/><path class="color" d="M62 262A138 138 0 0 1 338 262" pathLength="100" stroke="#6fb7ff"/><path class="color" d="M73 262A127 127 0 0 1 327 262" pathLength="100" stroke="#b79bf2"/></g>
-<g class="nube"><g transform="translate(48 280)"><path d="M-52 26a22 22 0 0 1 2-44 30 30 0 0 1 54-14 24 24 0 0 1 36 18 21 21 0 0 1 8 40z"/></g><g transform="translate(358 280)"><path d="M-52 26a22 22 0 0 1 2-44 30 30 0 0 1 54-14 24 24 0 0 1 36 18 21 21 0 0 1 8 40z"/></g></g>
 <circle class="aura" cx="200" cy="226" r="135" fill="url(#g)"/>
-<g class="estrella" id="estrella">
+<g id="foto"><circle cx="200" cy="262" r="121" fill="#fff"/><clipPath id="redondo"><circle cx="200" cy="262" r="114"/></clipPath><image href="foto.jpg" x="86" y="148" width="228" height="228" clip-path="url(#redondo)"/></g>
+<g class="nube"><g transform="translate(48 280)"><path d="M-52 26a22 22 0 0 1 2-44 30 30 0 0 1 54-14 24 24 0 0 1 36 18 21 21 0 0 1 8 40z"/></g><g transform="translate(358 280)"><path d="M-52 26a22 22 0 0 1 2-44 30 30 0 0 1 54-14 24 24 0 0 1 36 18 21 21 0 0 1 8 40z"/></g></g>
+<g class="lugar"><g class="estrella" id="estrella">
 <path d="M200.0 148.0L227.6 188.0L274.2 201.9L244.7 240.5L245.8 289.1L200.0 273.0L154.2 289.1L155.3 240.5L125.8 201.9L172.4 188.0Z" fill="#ffd34d" stroke="#ffd34d" stroke-width="26" stroke-linejoin="round"/>
 <g class="ojos" fill="#27407a"><circle cx="180" cy="220" r="6"/><circle cx="220" cy="220" r="6"/></g><path class="feliz" d="M172 222q8-10 16 0M212 222q8-10 16 0" fill="none" stroke="#27407a" stroke-width="5" stroke-linecap="round"/>
 <circle cx="166" cy="236" r="8" fill="#ff9f8a"/><circle cx="234" cy="236" r="8" fill="#ff9f8a"/>
 <path d="M186 236q14 16 28 0" fill="none" stroke="#27407a" stroke-width="5" stroke-linecap="round"/>
 </g>
-<circle class="chapa" cx="200" cy="334" r="36" fill="#ff6f91"/>
+</g><g class="boton"><circle class="chapa" cx="200" cy="334" r="36" fill="#ff6f91"/>
 <path class="tri" d="M190 318v32l27-16z" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
-<g class="ii" fill="#fff"><rect x="185" y="317" width="11" height="34" rx="4"/><rect x="204" y="317" width="11" height="34" rx="4"/></g>
+<g class="ii" fill="#fff"><rect x="185" y="317" width="11" height="34" rx="4"/><rect x="204" y="317" width="11" height="34" rx="4"/></g></g>
 </svg>
 </button>
 <p id="estado" role="status">Tocá la estrella para escucharlo</p>
@@ -90,7 +99,7 @@ function magia(x,y,cant,radio){if(quieto||!document.body.animate)return;
    {transform:o+'translate('+dx+'px,'+dy+'px) scale(1.2) rotate(140deg)',opacity:1,offset:.55,easing:'ease-in'},
    {transform:o+'translate('+dx*1.1+'px,'+(dy+70)+'px) scale(0) rotate(260deg)',opacity:0}],{duration:1100+Math.random()*800,easing:'cubic-bezier(.1,.8,.3,1)'});
   m.onfinish=(function(q){return function(){q.remove()}})(d)}}
-function centro(){var q=document.getElementById('estrella').getBoundingClientRect();return [q.left+q.width/2,q.top+q.height/2]}
+function centro(){var q=document.getElementById(b.classList.contains('abierta')?'foto':'estrella').getBoundingClientRect();return [q.left+q.width/2,q.top+q.height/2]}
 function estalla(){var c=centro();magia(c[0],c[1],34,Math.min(innerWidth*.55,320));if(quieto||!b.animate)return;
  var o=document.createElement('div');o.className='onda';o.style.left=c[0]+'px';o.style.top=c[1]+'px';document.body.appendChild(o);
  o.animate([{transform:'scale(.4)',opacity:.9},{transform:'scale(3)',opacity:0}],{duration:900,easing:'ease-out'}).onfinish=function(){o.remove()};
@@ -100,7 +109,7 @@ for(var k=0;k<16;k++){var w=document.createElementNS('http://www.w3.org/2000/svg
  w.setAttribute('aria-hidden','true');w.innerHTML='<path d="'+D4+'"/>';w.style.cssText='width:'+h+'px;left:'+(k*61.8+4)%96+'%;top:'+(k*37.7+3)%95+'%;animation-delay:-'+k*.73%4+'s';document.body.prepend(w)}
 b.onclick=function(){if(a.paused)estalla();if(!a.paused){a.pause();return}
  var p=a.play();if(p)p.catch(function(){e.textContent='No se pudo reproducir. Probá con “Guardar el audio”.'})};
-a.onplay=function(){b.classList.add('suena');b.setAttribute('aria-label','Pausar');e.textContent='';pinta();cora();clearInterval(t);t=setInterval(cora,900)};
+a.onplay=function(){b.classList.add('abierta');b.classList.add('suena');b.setAttribute('aria-label','Pausar');e.textContent='';pinta();cora();clearInterval(t);t=setInterval(cora,900)};
 a.onpause=function(){clearInterval(t);b.classList.remove('suena');b.setAttribute('aria-label','Escuchar al abuelo Cacho');if(!a.ended)e.textContent='Tocá la estrella para seguir'};
 a.onended=function(){pinta();estalla();setTimeout(estalla,700);e.textContent='El abuelo Cacho te mira desde el cielo. Tocá la estrella para escucharlo otra vez.'};
 </script>
